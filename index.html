@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Motocicletas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🏍️ Taller de Motocicletas</h1>
+        <nav>
+            <ul>
+                <li><a href="#clientes" onclick="cargarSeccion('clientes'); return false;">👥 Clientes</a></li>
+                <li><a href="#productos" onclick="cargarSeccion('productos'); return false;">📦 Inventario</a></li>
+                <li><a href="#servicios" onclick="cargarSeccion('servicios'); return false;">🔧 Servicios</a></li>
+                <li><a href="#ordenes" onclick="cargarSeccion('ordenes'); return false;">📋 Órdenes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+        <section id="bienvenida">
+            <h2>Bienvenido al Taller en linea</h2>
+            <p>Selecciona una opción del menú para comenzar.</p>
+            <div class="estadisticas-rapidas">
+                <div class="estadistica">
+                    <h3 id="total-clientes">--</h3>
+                    <p>Clientes Registrados</p>
+                </div>
+                <div class="estadistica">
+                    <h3 id="total-productos">--</h3>
+                    <p>Productos en Inventario</p>
+                </div>
+                <div class="estadistica">
+                    <h3 id="total-servicios">--</h3>
+                    <p>Servicios Activos</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Taller de Motocicletas &copy; 2025</p>
+    </footer>
+
+    <script src="js/scriptv2.js"></script>
+</body>
+</html>

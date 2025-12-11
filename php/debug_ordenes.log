@@ -1,0 +1,1493 @@
+[2025-12-08 21:48:01] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-08 21:48:01] ÓRDENES: Método: GET
+[2025-12-08 21:48:01] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765226881769
+[2025-12-08 21:48:01] ÓRDENES: GET: {"accion":"listar","_":"1765226881769"}
+[2025-12-08 21:48:01] ÓRDENES: POST: []
+[2025-12-08 21:48:01] ÓRDENES: Procesando acción: listar
+[2025-12-08 21:48:01] ÓRDENES: Iniciando listarOrdenes
+[2025-12-08 21:48:01] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-08 21:48:01] ÓRDENES: Encontradas 0 órdenes
+[2025-12-08 21:48:01] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:14:48] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:14:48] ÓRDENES: Método: GET
+[2025-12-09 02:14:48] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765242888215
+[2025-12-09 02:14:48] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765242888215"}
+[2025-12-09 02:14:48] ÓRDENES: POST: []
+[2025-12-09 02:14:48] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 02:14:48] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 02:14:48] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 02:14:48] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:14:48] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:14:48] ÓRDENES: Método: GET
+[2025-12-09 02:14:48] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765242888217
+[2025-12-09 02:14:48] ÓRDENES: GET: {"accion":"listar","_":"1765242888217"}
+[2025-12-09 02:14:48] ÓRDENES: POST: []
+[2025-12-09 02:14:48] ÓRDENES: Procesando acción: listar
+[2025-12-09 02:14:48] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 02:14:48] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 02:14:48] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 02:14:48] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:38:00] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:38:00] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:38:00] ÓRDENES: Método: GET
+[2025-12-09 02:38:00] ÓRDENES: Método: GET
+[2025-12-09 02:38:00] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765244280766
+[2025-12-09 02:38:00] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765244280767
+[2025-12-09 02:38:00] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765244280766"}
+[2025-12-09 02:38:00] ÓRDENES: GET: {"accion":"listar","_":"1765244280767"}
+[2025-12-09 02:38:00] ÓRDENES: POST: []
+[2025-12-09 02:38:00] ÓRDENES: POST: []
+[2025-12-09 02:38:00] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 02:38:00] ÓRDENES: Procesando acción: listar
+[2025-12-09 02:38:00] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 02:38:00] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 02:38:00] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 02:38:00] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 02:38:00] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 02:38:00] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:38:00] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:38:02] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:38:02] ÓRDENES: Método: GET
+[2025-12-09 02:38:02] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765244282661
+[2025-12-09 02:38:02] ÓRDENES: GET: {"accion":"listar","_":"1765244282661"}
+[2025-12-09 02:38:02] ÓRDENES: POST: []
+[2025-12-09 02:38:02] ÓRDENES: Procesando acción: listar
+[2025-12-09 02:38:02] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 02:38:02] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 02:38:02] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 02:38:02] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 02:38:02] ÓRDENES: Método: GET
+[2025-12-09 02:38:02] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 02:38:02] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765244282660
+[2025-12-09 02:38:02] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765244282660"}
+[2025-12-09 02:38:02] ÓRDENES: POST: []
+[2025-12-09 02:38:02] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 02:38:02] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 02:38:02] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 02:38:02] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:43:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:43:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:43:57] ÓRDENES: Método: GET
+[2025-12-09 03:43:57] ÓRDENES: Método: GET
+[2025-12-09 03:43:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765248237721
+[2025-12-09 03:43:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765248237721
+[2025-12-09 03:43:57] ÓRDENES: GET: {"accion":"listar","_":"1765248237721"}
+[2025-12-09 03:43:57] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765248237721"}
+[2025-12-09 03:43:57] ÓRDENES: POST: []
+[2025-12-09 03:43:57] ÓRDENES: POST: []
+[2025-12-09 03:43:57] ÓRDENES: Procesando acción: listar
+[2025-12-09 03:43:57] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 03:43:57] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 03:43:57] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 03:43:57] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 03:43:57] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 03:43:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:43:57] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 03:43:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:43:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:43:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:43:57] ÓRDENES: Método: GET
+[2025-12-09 03:43:57] ÓRDENES: Método: GET
+[2025-12-09 03:43:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765248237822
+[2025-12-09 03:43:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765248237822
+[2025-12-09 03:43:57] ÓRDENES: GET: {"accion":"listar","_":"1765248237822"}
+[2025-12-09 03:43:57] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765248237822"}
+[2025-12-09 03:43:57] ÓRDENES: POST: []
+[2025-12-09 03:43:57] ÓRDENES: POST: []
+[2025-12-09 03:43:57] ÓRDENES: Procesando acción: listar
+[2025-12-09 03:43:57] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 03:43:57] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 03:43:57] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 03:43:57] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 03:43:57] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 03:43:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:43:57] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 03:43:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:44:26] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:44:26] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:44:26] ÓRDENES: Método: GET
+[2025-12-09 03:44:26] ÓRDENES: Método: GET
+[2025-12-09 03:44:26] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765248266444
+[2025-12-09 03:44:26] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765248266444
+[2025-12-09 03:44:26] ÓRDENES: GET: {"accion":"listar","_":"1765248266444"}
+[2025-12-09 03:44:26] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765248266444"}
+[2025-12-09 03:44:26] ÓRDENES: POST: []
+[2025-12-09 03:44:26] ÓRDENES: POST: []
+[2025-12-09 03:44:26] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 03:44:26] ÓRDENES: Procesando acción: listar
+[2025-12-09 03:44:26] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 03:44:26] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 03:44:26] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 03:44:26] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 03:44:26] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:44:26] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 03:44:26] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:44:26] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:44:26] ÓRDENES: Método: GET
+[2025-12-09 03:44:26] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765248266546
+[2025-12-09 03:44:26] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765248266546"}
+[2025-12-09 03:44:26] ÓRDENES: POST: []
+[2025-12-09 03:44:26] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 03:44:26] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 03:44:26] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 03:44:26] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 03:44:26] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 03:44:26] ÓRDENES: Método: GET
+[2025-12-09 03:44:26] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765248266547
+[2025-12-09 03:44:26] ÓRDENES: GET: {"accion":"listar","_":"1765248266547"}
+[2025-12-09 03:44:26] ÓRDENES: POST: []
+[2025-12-09 03:44:26] ÓRDENES: Procesando acción: listar
+[2025-12-09 03:44:26] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 03:44:26] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 03:44:26] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 03:44:26] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:04:25] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:04:25] ÓRDENES: Método: GET
+[2025-12-09 04:04:25] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765249465644
+[2025-12-09 04:04:25] ÓRDENES: GET: {"accion":"listar","_":"1765249465644"}
+[2025-12-09 04:04:25] ÓRDENES: POST: []
+[2025-12-09 04:04:25] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:04:25] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:04:25] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:04:25] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:04:25] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:04:25] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:04:25] ÓRDENES: Método: GET
+[2025-12-09 04:04:25] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765249465643
+[2025-12-09 04:04:25] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765249465643"}
+[2025-12-09 04:04:25] ÓRDENES: POST: []
+[2025-12-09 04:04:25] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:04:25] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:04:25] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:04:25] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:04:35] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:04:35] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:04:35] ÓRDENES: Método: GET
+[2025-12-09 04:04:35] ÓRDENES: Método: GET
+[2025-12-09 04:04:35] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765249475013
+[2025-12-09 04:04:35] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765249475013
+[2025-12-09 04:04:35] ÓRDENES: GET: {"accion":"listar","_":"1765249475013"}
+[2025-12-09 04:04:35] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765249475013"}
+[2025-12-09 04:04:35] ÓRDENES: POST: []
+[2025-12-09 04:04:35] ÓRDENES: POST: []
+[2025-12-09 04:04:35] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:04:35] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:04:35] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:04:35] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:04:35] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:04:35] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:04:35] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:04:35] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:04:35] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:14:04] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:14:04] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:14:04] ÓRDENES: Método: GET
+[2025-12-09 04:14:04] ÓRDENES: Método: GET
+[2025-12-09 04:14:04] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765250044386
+[2025-12-09 04:14:04] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765250044387
+[2025-12-09 04:14:04] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765250044386"}
+[2025-12-09 04:14:04] ÓRDENES: GET: {"accion":"listar","_":"1765250044387"}
+[2025-12-09 04:14:04] ÓRDENES: POST: []
+[2025-12-09 04:14:04] ÓRDENES: POST: []
+[2025-12-09 04:14:04] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:14:04] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:14:04] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:14:04] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:14:04] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:14:04] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:14:04] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:14:04] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:14:04] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:14:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:14:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:14:56] ÓRDENES: Método: GET
+[2025-12-09 04:14:56] ÓRDENES: Método: GET
+[2025-12-09 04:14:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765250096053
+[2025-12-09 04:14:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765250096053
+[2025-12-09 04:14:56] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765250096053"}
+[2025-12-09 04:14:56] ÓRDENES: POST: []
+[2025-12-09 04:14:56] ÓRDENES: GET: {"accion":"listar","_":"1765250096053"}
+[2025-12-09 04:14:56] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:14:56] ÓRDENES: POST: []
+[2025-12-09 04:14:56] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:14:56] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:14:56] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:14:56] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:14:56] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:14:56] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:14:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:14:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:22:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:22:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:22:59] ÓRDENES: Método: GET
+[2025-12-09 04:22:59] ÓRDENES: Método: GET
+[2025-12-09 04:22:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765250579748
+[2025-12-09 04:22:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765250579749
+[2025-12-09 04:22:59] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765250579748"}
+[2025-12-09 04:22:59] ÓRDENES: GET: {"accion":"listar","_":"1765250579749"}
+[2025-12-09 04:22:59] ÓRDENES: POST: []
+[2025-12-09 04:22:59] ÓRDENES: POST: []
+[2025-12-09 04:22:59] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:22:59] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:22:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:22:59] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:22:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:22:59] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:22:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:22:59] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:22:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:34:32] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:34:32] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:34:32] ÓRDENES: Método: GET
+[2025-12-09 04:34:32] ÓRDENES: Método: GET
+[2025-12-09 04:34:32] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765251272328
+[2025-12-09 04:34:32] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765251272327
+[2025-12-09 04:34:32] ÓRDENES: GET: {"accion":"listar","_":"1765251272328"}
+[2025-12-09 04:34:32] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765251272327"}
+[2025-12-09 04:34:32] ÓRDENES: POST: []
+[2025-12-09 04:34:32] ÓRDENES: POST: []
+[2025-12-09 04:34:32] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:34:32] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:34:32] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:34:32] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:34:32] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:34:32] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:34:32] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:34:32] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:34:32] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:35:13] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:35:13] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:35:13] ÓRDENES: Método: GET
+[2025-12-09 04:35:13] ÓRDENES: Método: GET
+[2025-12-09 04:35:13] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765251313914
+[2025-12-09 04:35:13] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765251313914
+[2025-12-09 04:35:13] ÓRDENES: GET: {"accion":"listar","_":"1765251313914"}
+[2025-12-09 04:35:13] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765251313914"}
+[2025-12-09 04:35:13] ÓRDENES: POST: []
+[2025-12-09 04:35:13] ÓRDENES: POST: []
+[2025-12-09 04:35:13] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:35:13] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:35:13] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:35:13] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:35:13] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:35:13] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:35:13] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:35:13] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:35:13] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:36:01] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:36:01] ÓRDENES: Método: GET
+[2025-12-09 04:36:01] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765251361929
+[2025-12-09 04:36:01] ÓRDENES: GET: {"accion":"listar","_":"1765251361929"}
+[2025-12-09 04:36:01] ÓRDENES: POST: []
+[2025-12-09 04:36:01] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:36:01] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:36:01] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:36:01] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:36:01] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:36:01] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:36:01] ÓRDENES: Método: GET
+[2025-12-09 04:36:01] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765251361928
+[2025-12-09 04:36:01] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765251361928"}
+[2025-12-09 04:36:02] ÓRDENES: POST: []
+[2025-12-09 04:36:02] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:36:02] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:36:02] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:36:02] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:40:54] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:40:54] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:40:54] ÓRDENES: Método: GET
+[2025-12-09 04:40:54] ÓRDENES: Método: GET
+[2025-12-09 04:40:54] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765251654740
+[2025-12-09 04:40:54] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765251654740
+[2025-12-09 04:40:54] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765251654740"}
+[2025-12-09 04:40:54] ÓRDENES: GET: {"accion":"listar","_":"1765251654740"}
+[2025-12-09 04:40:54] ÓRDENES: POST: []
+[2025-12-09 04:40:54] ÓRDENES: POST: []
+[2025-12-09 04:40:54] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:40:54] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:40:54] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:40:54] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:40:54] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:40:54] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:40:54] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:40:54] ÓRDENES: Datos cargados: 3 clientes, 0 motos, 1 mecánicos
+[2025-12-09 04:40:54] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:12] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:12] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:12] ÓRDENES: Método: GET
+[2025-12-09 04:55:12] ÓRDENES: Método: GET
+[2025-12-09 04:55:12] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252512510
+[2025-12-09 04:55:12] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252512510
+[2025-12-09 04:55:12] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252512510"}
+[2025-12-09 04:55:12] ÓRDENES: GET: {"accion":"listar","_":"1765252512510"}
+[2025-12-09 04:55:12] ÓRDENES: POST: []
+[2025-12-09 04:55:12] ÓRDENES: POST: []
+[2025-12-09 04:55:12] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:55:12] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:55:12] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:55:12] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:55:12] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:55:12] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:55:12] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:12] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:55:12] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:49] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:49] ÓRDENES: Método: GET
+[2025-12-09 04:55:49] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252549477
+[2025-12-09 04:55:49] ÓRDENES: GET: {"accion":"listar","_":"1765252549477"}
+[2025-12-09 04:55:49] ÓRDENES: POST: []
+[2025-12-09 04:55:49] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:55:49] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:55:49] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:55:49] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:55:49] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:49] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:49] ÓRDENES: Método: GET
+[2025-12-09 04:55:49] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252549476
+[2025-12-09 04:55:49] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252549476"}
+[2025-12-09 04:55:49] ÓRDENES: POST: []
+[2025-12-09 04:55:49] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:55:49] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:55:49] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:55:49] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:55:56] ÓRDENES: Método: GET
+[2025-12-09 04:55:56] ÓRDENES: Método: GET
+[2025-12-09 04:55:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252556170
+[2025-12-09 04:55:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252556171
+[2025-12-09 04:55:56] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252556170"}
+[2025-12-09 04:55:56] ÓRDENES: GET: {"accion":"listar","_":"1765252556171"}
+[2025-12-09 04:55:56] ÓRDENES: POST: []
+[2025-12-09 04:55:56] ÓRDENES: POST: []
+[2025-12-09 04:55:56] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:55:56] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:55:56] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:55:56] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:55:56] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:55:56] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:55:56] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:55:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:55:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:56:25] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:56:25] ÓRDENES: Método: GET
+[2025-12-09 04:56:25] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252585973
+[2025-12-09 04:56:25] ÓRDENES: GET: {"accion":"listar","_":"1765252585973"}
+[2025-12-09 04:56:25] ÓRDENES: POST: []
+[2025-12-09 04:56:25] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:56:25] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:56:25] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:56:25] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:56:25] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:56:25] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:56:25] ÓRDENES: Método: GET
+[2025-12-09 04:56:25] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252585973
+[2025-12-09 04:56:25] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252585973"}
+[2025-12-09 04:56:25] ÓRDENES: POST: []
+[2025-12-09 04:56:25] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:56:25] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:56:25] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:56:25] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:57:05] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:57:05] ÓRDENES: Método: GET
+[2025-12-09 04:57:05] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252625257
+[2025-12-09 04:57:05] ÓRDENES: GET: {"accion":"listar","_":"1765252625257"}
+[2025-12-09 04:57:05] ÓRDENES: POST: []
+[2025-12-09 04:57:05] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:57:05] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:57:05] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:57:05] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:57:05] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:57:05] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:57:05] ÓRDENES: Método: GET
+[2025-12-09 04:57:05] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252625255
+[2025-12-09 04:57:05] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252625255"}
+[2025-12-09 04:57:05] ÓRDENES: POST: []
+[2025-12-09 04:57:05] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:57:05] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:57:05] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:57:05] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:57:18] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:57:18] ÓRDENES: Método: GET
+[2025-12-09 04:57:18] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765252638049
+[2025-12-09 04:57:18] ÓRDENES: GET: {"accion":"listar","_":"1765252638049"}
+[2025-12-09 04:57:18] ÓRDENES: POST: []
+[2025-12-09 04:57:18] ÓRDENES: Procesando acción: listar
+[2025-12-09 04:57:18] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 04:57:18] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 04:57:18] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 04:57:18] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 04:57:18] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 04:57:18] ÓRDENES: Método: GET
+[2025-12-09 04:57:18] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765252638048
+[2025-12-09 04:57:18] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765252638048"}
+[2025-12-09 04:57:18] ÓRDENES: POST: []
+[2025-12-09 04:57:18] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 04:57:18] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 04:57:18] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 04:57:18] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:08:35] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:08:35] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:08:35] ÓRDENES: Método: GET
+[2025-12-09 05:08:35] ÓRDENES: Método: GET
+[2025-12-09 05:08:35] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765253315386
+[2025-12-09 05:08:35] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765253315387
+[2025-12-09 05:08:35] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765253315386"}
+[2025-12-09 05:08:35] ÓRDENES: GET: {"accion":"listar","_":"1765253315387"}
+[2025-12-09 05:08:35] ÓRDENES: POST: []
+[2025-12-09 05:08:35] ÓRDENES: POST: []
+[2025-12-09 05:08:35] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 05:08:35] ÓRDENES: Procesando acción: listar
+[2025-12-09 05:08:35] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 05:08:35] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 05:08:35] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 05:08:35] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 05:08:35] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:08:35] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 05:08:35] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:29:22] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:29:22] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:29:22] ÓRDENES: Método: GET
+[2025-12-09 05:29:22] ÓRDENES: Método: GET
+[2025-12-09 05:29:22] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765254562198
+[2025-12-09 05:29:22] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765254562197
+[2025-12-09 05:29:22] ÓRDENES: GET: {"accion":"listar","_":"1765254562198"}
+[2025-12-09 05:29:22] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765254562197"}
+[2025-12-09 05:29:22] ÓRDENES: POST: []
+[2025-12-09 05:29:22] ÓRDENES: POST: []
+[2025-12-09 05:29:22] ÓRDENES: Procesando acción: listar
+[2025-12-09 05:29:22] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 05:29:22] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 05:29:22] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 05:29:22] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 05:29:22] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 05:29:22] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:29:22] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 05:29:22] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:51:39] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:51:39] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 05:51:39] ÓRDENES: Método: GET
+[2025-12-09 05:51:39] ÓRDENES: Método: GET
+[2025-12-09 05:51:39] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765255899579
+[2025-12-09 05:51:39] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765255899580
+[2025-12-09 05:51:39] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765255899579"}
+[2025-12-09 05:51:39] ÓRDENES: GET: {"accion":"listar","_":"1765255899580"}
+[2025-12-09 05:51:39] ÓRDENES: POST: []
+[2025-12-09 05:51:39] ÓRDENES: POST: []
+[2025-12-09 05:51:39] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 05:51:39] ÓRDENES: Procesando acción: listar
+[2025-12-09 05:51:39] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 05:51:39] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 05:51:39] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 05:51:39] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 05:51:39] ÓRDENES: Datos cargados: 3 clientes, 1 motos, 1 mecánicos
+[2025-12-09 05:51:39] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 05:51:39] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:10] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:10] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:10] ÓRDENES: Método: GET
+[2025-12-09 06:08:10] ÓRDENES: Método: GET
+[2025-12-09 06:08:10] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256890253
+[2025-12-09 06:08:10] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765256890252
+[2025-12-09 06:08:10] ÓRDENES: GET: {"accion":"listar","_":"1765256890253"}
+[2025-12-09 06:08:10] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765256890252"}
+[2025-12-09 06:08:10] ÓRDENES: POST: []
+[2025-12-09 06:08:10] ÓRDENES: POST: []
+[2025-12-09 06:08:10] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:10] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 06:08:10] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:10] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 06:08:10] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:10] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:10] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:10] ÓRDENES: Datos cargados: 3 clientes, 1 motos, 1 mecánicos
+[2025-12-09 06:08:10] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:58] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:58] ÓRDENES: Método: GET
+[2025-12-09 06:08:58] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256938830
+[2025-12-09 06:08:58] ÓRDENES: GET: {"accion":"listar","_":"1765256938830"}
+[2025-12-09 06:08:58] ÓRDENES: POST: []
+[2025-12-09 06:08:58] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:58] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:58] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:58] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:58] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:59] ÓRDENES: Método: GET
+[2025-12-09 06:08:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256939335
+[2025-12-09 06:08:59] ÓRDENES: GET: {"accion":"listar","_":"1765256939335"}
+[2025-12-09 06:08:59] ÓRDENES: POST: []
+[2025-12-09 06:08:59] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:59] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:59] ÓRDENES: Método: GET
+[2025-12-09 06:08:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256939519
+[2025-12-09 06:08:59] ÓRDENES: GET: {"accion":"listar","_":"1765256939519"}
+[2025-12-09 06:08:59] ÓRDENES: POST: []
+[2025-12-09 06:08:59] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:59] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:59] ÓRDENES: Método: GET
+[2025-12-09 06:08:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256939707
+[2025-12-09 06:08:59] ÓRDENES: GET: {"accion":"listar","_":"1765256939707"}
+[2025-12-09 06:08:59] ÓRDENES: POST: []
+[2025-12-09 06:08:59] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:59] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:08:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:08:59] ÓRDENES: Método: GET
+[2025-12-09 06:08:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256939886
+[2025-12-09 06:08:59] ÓRDENES: GET: {"accion":"listar","_":"1765256939886"}
+[2025-12-09 06:08:59] ÓRDENES: POST: []
+[2025-12-09 06:08:59] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:08:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:08:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:08:59] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:08:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:09:00] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:09:00] ÓRDENES: Método: GET
+[2025-12-09 06:09:00] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256940049
+[2025-12-09 06:09:00] ÓRDENES: GET: {"accion":"listar","_":"1765256940049"}
+[2025-12-09 06:09:00] ÓRDENES: POST: []
+[2025-12-09 06:09:00] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:09:00] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:09:00] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:09:00] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:09:00] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:09:00] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:09:00] ÓRDENES: Método: GET
+[2025-12-09 06:09:00] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256940219
+[2025-12-09 06:09:00] ÓRDENES: GET: {"accion":"listar","_":"1765256940219"}
+[2025-12-09 06:09:00] ÓRDENES: POST: []
+[2025-12-09 06:09:00] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:09:00] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:09:00] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:09:00] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:09:00] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:09:00] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:09:00] ÓRDENES: Método: GET
+[2025-12-09 06:09:00] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765256940413
+[2025-12-09 06:09:00] ÓRDENES: GET: {"accion":"listar","_":"1765256940413"}
+[2025-12-09 06:09:00] ÓRDENES: POST: []
+[2025-12-09 06:09:00] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:09:00] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:09:00] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:09:00] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:09:00] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:12:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:12:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:12:41] ÓRDENES: Método: GET
+[2025-12-09 06:12:41] ÓRDENES: Método: GET
+[2025-12-09 06:12:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765257161978
+[2025-12-09 06:12:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765257161979
+[2025-12-09 06:12:41] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765257161978"}
+[2025-12-09 06:12:41] ÓRDENES: GET: {"accion":"listar","_":"1765257161979"}
+[2025-12-09 06:12:41] ÓRDENES: POST: []
+[2025-12-09 06:12:41] ÓRDENES: POST: []
+[2025-12-09 06:12:41] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 06:12:42] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:12:42] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 06:12:42] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:12:42] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:12:42] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:12:42] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 06:12:42] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:12:42] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:12:44] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:12:44] ÓRDENES: Método: GET
+[2025-12-09 06:12:44] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765257164509
+[2025-12-09 06:12:44] ÓRDENES: GET: {"accion":"listar","_":"1765257164509"}
+[2025-12-09 06:12:44] ÓRDENES: POST: []
+[2025-12-09 06:12:44] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:12:44] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:12:44] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:12:44] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:12:44] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:15:58] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:15:58] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:15:58] ÓRDENES: Método: GET
+[2025-12-09 06:15:58] ÓRDENES: Método: GET
+[2025-12-09 06:15:58] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765257358257
+[2025-12-09 06:15:58] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765257358258
+[2025-12-09 06:15:58] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765257358257"}
+[2025-12-09 06:15:58] ÓRDENES: GET: {"accion":"listar","_":"1765257358258"}
+[2025-12-09 06:15:58] ÓRDENES: POST: []
+[2025-12-09 06:15:58] ÓRDENES: POST: []
+[2025-12-09 06:15:58] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 06:15:58] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:15:58] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 06:15:58] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:15:58] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:15:58] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:15:58] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:15:58] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 06:15:58] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:25:17] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:25:17] ÓRDENES: Método: GET
+[2025-12-09 06:25:17] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765257917324
+[2025-12-09 06:25:17] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765257917324"}
+[2025-12-09 06:25:17] ÓRDENES: POST: []
+[2025-12-09 06:25:17] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 06:25:17] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 06:25:17] ÓRDENES: Datos cargados: 3 clientes, 3 motos, 1 mecánicos
+[2025-12-09 06:25:17] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 06:25:17] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 06:25:17] ÓRDENES: Método: GET
+[2025-12-09 06:25:17] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765257917325
+[2025-12-09 06:25:17] ÓRDENES: GET: {"accion":"listar","_":"1765257917325"}
+[2025-12-09 06:25:17] ÓRDENES: POST: []
+[2025-12-09 06:25:17] ÓRDENES: Procesando acción: listar
+[2025-12-09 06:25:17] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 06:25:17] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 06:25:17] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 06:25:17] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:45:47] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:45:47] ÓRDENES: Método: GET
+[2025-12-09 17:45:47] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765298747837
+[2025-12-09 17:45:47] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765298747837"}
+[2025-12-09 17:45:47] ÓRDENES: POST: []
+[2025-12-09 17:45:47] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 17:45:47] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 17:45:47] ÓRDENES: Datos cargados: 3 clientes, 4 motos, 1 mecánicos
+[2025-12-09 17:45:47] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:45:47] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:45:47] ÓRDENES: Método: GET
+[2025-12-09 17:45:47] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765298747838
+[2025-12-09 17:45:47] ÓRDENES: GET: {"accion":"listar","_":"1765298747838"}
+[2025-12-09 17:45:47] ÓRDENES: POST: []
+[2025-12-09 17:45:47] ÓRDENES: Procesando acción: listar
+[2025-12-09 17:45:47] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 17:45:47] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 17:45:47] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 17:45:47] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:46:27] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:46:27] ÓRDENES: Método: POST
+[2025-12-09 17:46:27] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=crear
+[2025-12-09 17:46:27] ÓRDENES: GET: {"accion":"crear"}
+[2025-12-09 17:46:27] ÓRDENES: POST: {"id_orden":"","id_cliente":"5","id_motocicleta":"5","id_empleado_mecanico":"1","descripcion_problema":"jkjkj","diagnostico":"kk"}
+[2025-12-09 17:46:27] ÓRDENES: Procesando acción: crear
+[2025-12-09 17:46:27] ÓRDENES: Ejecutando crearOrden
+[2025-12-09 17:46:27] ÓRDENES: Datos: cliente=5, moto=5, mecanico=1
+[2025-12-09 17:46:27] ÓRDENES: Orden creada exitosamente con ID: 1
+[2025-12-09 17:46:27] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:46:27] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:46:27] ÓRDENES: Método: GET
+[2025-12-09 17:46:27] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765298787659
+[2025-12-09 17:46:27] ÓRDENES: GET: {"accion":"listar","_":"1765298787659"}
+[2025-12-09 17:46:27] ÓRDENES: POST: []
+[2025-12-09 17:46:27] ÓRDENES: Procesando acción: listar
+[2025-12-09 17:46:27] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 17:46:27] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 17:46:27] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 17:46:27] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:50:12] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:50:12] ÓRDENES: Método: GET
+[2025-12-09 17:50:12] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765299012280
+[2025-12-09 17:50:12] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 17:50:12] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765299012280"}
+[2025-12-09 17:50:12] ÓRDENES: Método: GET
+[2025-12-09 17:50:12] ÓRDENES: POST: []
+[2025-12-09 17:50:12] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765299012281
+[2025-12-09 17:50:12] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 17:50:12] ÓRDENES: GET: {"accion":"listar","_":"1765299012281"}
+[2025-12-09 17:50:12] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 17:50:12] ÓRDENES: POST: []
+[2025-12-09 17:50:12] ÓRDENES: Procesando acción: listar
+[2025-12-09 17:50:12] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 17:50:12] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-09 17:50:12] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 17:50:12] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 17:50:12] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 17:50:12] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:00:31] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:00:31] ÓRDENES: Método: GET
+[2025-12-09 18:00:31] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765299631058
+[2025-12-09 18:00:31] ÓRDENES: GET: {"accion":"listar","_":"1765299631058"}
+[2025-12-09 18:00:31] ÓRDENES: POST: []
+[2025-12-09 18:00:31] ÓRDENES: Procesando acción: listar
+[2025-12-09 18:00:31] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 18:00:31] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 18:00:31] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 18:00:31] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:00:31] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:00:31] ÓRDENES: Método: GET
+[2025-12-09 18:00:31] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765299631058
+[2025-12-09 18:00:31] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765299631058"}
+[2025-12-09 18:00:31] ÓRDENES: POST: []
+[2025-12-09 18:00:31] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 18:00:31] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 18:00:31] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-09 18:00:31] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:01:11] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:01:11] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:01:11] ÓRDENES: Método: GET
+[2025-12-09 18:01:11] ÓRDENES: Método: GET
+[2025-12-09 18:01:11] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765299671768
+[2025-12-09 18:01:11] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765299671767
+[2025-12-09 18:01:11] ÓRDENES: GET: {"accion":"listar","_":"1765299671768"}
+[2025-12-09 18:01:11] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765299671767"}
+[2025-12-09 18:01:11] ÓRDENES: POST: []
+[2025-12-09 18:01:11] ÓRDENES: POST: []
+[2025-12-09 18:01:11] ÓRDENES: Procesando acción: listar
+[2025-12-09 18:01:11] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 18:01:11] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 18:01:11] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 18:01:11] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 18:01:11] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 18:01:11] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:01:11] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-09 18:01:11] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:07:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:07:41] ÓRDENES: Método: GET
+[2025-12-09 18:07:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765300061919
+[2025-12-09 18:07:41] ÓRDENES: GET: {"accion":"listar","_":"1765300061919"}
+[2025-12-09 18:07:41] ÓRDENES: POST: []
+[2025-12-09 18:07:41] ÓRDENES: Procesando acción: listar
+[2025-12-09 18:07:41] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 18:07:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:07:41] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 18:07:41] ÓRDENES: Método: GET
+[2025-12-09 18:07:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765300061918
+[2025-12-09 18:07:41] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 18:07:41] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765300061918"}
+[2025-12-09 18:07:41] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:07:41] ÓRDENES: POST: []
+[2025-12-09 18:07:41] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 18:07:41] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 18:07:41] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-09 18:07:41] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:46:29] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:46:29] ÓRDENES: Método: GET
+[2025-12-09 18:46:29] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765302389392
+[2025-12-09 18:46:29] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765302389392"}
+[2025-12-09 18:46:29] ÓRDENES: POST: []
+[2025-12-09 18:46:29] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-09 18:46:29] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:46:29] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-09 18:46:29] ÓRDENES: Método: GET
+[2025-12-09 18:46:29] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765302389393
+[2025-12-09 18:46:29] ÓRDENES: GET: {"accion":"listar","_":"1765302389393"}
+[2025-12-09 18:46:29] ÓRDENES: POST: []
+[2025-12-09 18:46:29] ÓRDENES: Procesando acción: listar
+[2025-12-09 18:46:29] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 18:46:29] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-09 18:46:29] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 18:46:29] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:46:29] ÓRDENES: Encontradas 1 órdenes
+[2025-12-09 18:46:29] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:47:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:47:57] ÓRDENES: Método: GET
+[2025-12-09 18:47:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=eliminar&id=1
+[2025-12-09 18:47:57] ÓRDENES: GET: {"accion":"eliminar","id":"1"}
+[2025-12-09 18:47:57] ÓRDENES: POST: []
+[2025-12-09 18:47:57] ÓRDENES: Procesando acción: eliminar
+[2025-12-09 18:47:57] ÓRDENES: Eliminando orden ID: 1
+[2025-12-09 18:47:57] ÓRDENES: Orden 1 eliminada exitosamente
+[2025-12-09 18:47:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-09 18:47:57] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-09 18:47:57] ÓRDENES: Método: GET
+[2025-12-09 18:47:57] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765302477578
+[2025-12-09 18:47:57] ÓRDENES: GET: {"accion":"listar","_":"1765302477578"}
+[2025-12-09 18:47:57] ÓRDENES: POST: []
+[2025-12-09 18:47:57] ÓRDENES: Procesando acción: listar
+[2025-12-09 18:47:57] ÓRDENES: Iniciando listarOrdenes
+[2025-12-09 18:47:57] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-09 18:47:57] ÓRDENES: Encontradas 0 órdenes
+[2025-12-09 18:47:57] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:09:23] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:09:23] ÓRDENES: Método: GET
+[2025-12-11 00:09:23] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:09:23] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765408163407
+[2025-12-11 00:09:23] ÓRDENES: GET: {"accion":"listar","_":"1765408163407"}
+[2025-12-11 00:09:23] ÓRDENES: Método: GET
+[2025-12-11 00:09:23] ÓRDENES: POST: []
+[2025-12-11 00:09:23] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765408163404
+[2025-12-11 00:09:23] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:09:23] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765408163404"}
+[2025-12-11 00:09:23] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:09:23] ÓRDENES: POST: []
+[2025-12-11 00:09:23] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:09:23] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-11 00:09:23] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-11 00:09:23] ÓRDENES: Encontradas 0 órdenes
+[2025-12-11 00:09:23] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:09:23] ÓRDENES: Datos cargados: 3 clientes, 5 motos, 1 mecánicos
+[2025-12-11 00:09:23] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:15:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:15:56] ÓRDENES: Método: GET
+[2025-12-11 00:15:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765408556205
+[2025-12-11 00:15:56] ÓRDENES: GET: {"accion":"listar","_":"1765408556205"}
+[2025-12-11 00:15:56] ÓRDENES: POST: []
+[2025-12-11 00:15:56] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:15:56] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:15:56] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:15:56] ÓRDENES: Encontradas 0 órdenes
+[2025-12-11 00:15:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:15:56] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:15:56] ÓRDENES: Método: GET
+[2025-12-11 00:15:56] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765408556204
+[2025-12-11 00:15:56] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765408556204"}
+[2025-12-11 00:15:56] ÓRDENES: POST: []
+[2025-12-11 00:15:56] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-11 00:15:56] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-11 00:15:56] ÓRDENES: Datos cargados: 2 clientes, 1 motos, 1 mecánicos
+[2025-12-11 00:15:56] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:17:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:17:59] ÓRDENES: Método: POST
+[2025-12-11 00:17:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=crear
+[2025-12-11 00:17:59] ÓRDENES: GET: {"accion":"crear"}
+[2025-12-11 00:17:59] ÓRDENES: POST: {"id_orden":"","id_cliente":"2","id_motocicleta":"10","id_empleado_mecanico":"1","descripcion_problema":"ruidos en el motor","diagnostico":"falta de calibracion en las punterias"}
+[2025-12-11 00:17:59] ÓRDENES: Procesando acción: crear
+[2025-12-11 00:17:59] ÓRDENES: Ejecutando crearOrden
+[2025-12-11 00:17:59] ÓRDENES: Datos: cliente=2, moto=10, mecanico=1
+[2025-12-11 00:17:59] ÓRDENES: Orden creada exitosamente con ID: 2
+[2025-12-11 00:17:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:17:59] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:17:59] ÓRDENES: Método: GET
+[2025-12-11 00:17:59] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765408679426
+[2025-12-11 00:17:59] ÓRDENES: GET: {"accion":"listar","_":"1765408679426"}
+[2025-12-11 00:17:59] ÓRDENES: POST: []
+[2025-12-11 00:17:59] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:17:59] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:17:59] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:17:59] ÓRDENES: Encontradas 1 órdenes
+[2025-12-11 00:17:59] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:18:25] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:18:25] ÓRDENES: Método: GET
+[2025-12-11 00:18:25] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765408705492
+[2025-12-11 00:18:25] ÓRDENES: GET: {"accion":"listar","_":"1765408705492"}
+[2025-12-11 00:18:25] ÓRDENES: POST: []
+[2025-12-11 00:18:25] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:18:25] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:18:25] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:18:25] ÓRDENES: Encontradas 1 órdenes
+[2025-12-11 00:18:25] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:18:40] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:18:40] ÓRDENES: Método: GET
+[2025-12-11 00:18:40] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=eliminar&id=2
+[2025-12-11 00:18:40] ÓRDENES: GET: {"accion":"eliminar","id":"2"}
+[2025-12-11 00:18:40] ÓRDENES: POST: []
+[2025-12-11 00:18:40] ÓRDENES: Procesando acción: eliminar
+[2025-12-11 00:18:40] ÓRDENES: Eliminando orden ID: 2
+[2025-12-11 00:18:40] ÓRDENES: Orden 2 eliminada exitosamente
+[2025-12-11 00:18:40] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:18:40] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:18:40] ÓRDENES: Método: GET
+[2025-12-11 00:18:40] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765408720713
+[2025-12-11 00:18:40] ÓRDENES: GET: {"accion":"listar","_":"1765408720713"}
+[2025-12-11 00:18:40] ÓRDENES: POST: []
+[2025-12-11 00:18:40] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:18:40] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:18:40] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:18:40] ÓRDENES: Encontradas 0 órdenes
+[2025-12-11 00:18:40] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:33:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:33:41] ÓRDENES: === INICIO DE SOLICITUD ===
+[2025-12-11 00:33:41] ÓRDENES: Método: GET
+[2025-12-11 00:33:41] ÓRDENES: Método: GET
+[2025-12-11 00:33:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=listar&_=1765409621515
+[2025-12-11 00:33:41] ÓRDENES: URL: /taller_motocicletas/php/ordenes.php?accion=datos_formulario&_=1765409621514
+[2025-12-11 00:33:41] ÓRDENES: GET: {"accion":"listar","_":"1765409621515"}
+[2025-12-11 00:33:41] ÓRDENES: GET: {"accion":"datos_formulario","_":"1765409621514"}
+[2025-12-11 00:33:41] ÓRDENES: POST: []
+[2025-12-11 00:33:41] ÓRDENES: POST: []
+[2025-12-11 00:33:41] ÓRDENES: Procesando acción: listar
+[2025-12-11 00:33:41] ÓRDENES: Procesando acción: datos_formulario
+[2025-12-11 00:33:41] ÓRDENES: Iniciando listarOrdenes
+[2025-12-11 00:33:41] ÓRDENES: Iniciando obtenerDatosFormulario
+[2025-12-11 00:33:41] ÓRDENES: Ejecutando SQL: SELECT o.*, 
+                   c.nombre as cliente_nombre, 
+                   c.apellido as cliente_apellido,
+                   m.marca as motocicleta_marca, 
+                   m.modelo as motocicleta_modelo,
+                   e.nombre as mecanico_nombre,
+                   e.apellido as mecanico_apellido
+            FROM ordenes_servicio o
+            LEFT JOIN clientes c ON o.id_cliente = c.id_cliente
+            LEFT JOIN motocicletas m ON o.id_motocicleta = m.id_motocicleta
+            LEFT JOIN empleados e ON o.id_empleado_mecanico = e.id_empleado
+            ORDER BY o.fecha_entrada DESC
+[2025-12-11 00:33:41] ÓRDENES: Encontradas 0 órdenes
+[2025-12-11 00:33:41] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
+[2025-12-11 00:33:41] ÓRDENES: Datos cargados: 2 clientes, 2 motos, 1 mecánicos
+[2025-12-11 00:33:41] ÓRDENES: === FIN DE SOLICITUD - ÉXITO ===
